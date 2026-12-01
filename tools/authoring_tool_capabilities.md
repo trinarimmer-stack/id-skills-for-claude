@@ -14,8 +14,12 @@ actually buildable.
 
 > **Note on currency:** Authoring tool capabilities 
 > change with software updates. This file reflects 
-> features as of early 2026. Always check the 
-> tool's release notes for recent additions.
+> features as of late 2026, including Articulate's 
+> September 2026 platform update (Articulate 360 AI, 
+> Nova, and Frontline). AI features in particular 
+> are changing quickly, and many launch in beta. 
+> Always check the tool's release notes for 
+> recent additions.
 
 ---
 
@@ -31,6 +35,100 @@ your authoring tool upfront:
 Claude will then tailor recommendations 
 to what's technically achievable in 
 your specific environment.
+
+---
+
+## Articulate 360 AI: The September 2026 Platform Update
+
+### What Changed
+At Articuland in September 2026, Articulate 
+split its platform into two products, 
+both powered by a shared AI agent:
+
+- **Articulate 360 AI** — the subscription 
+  for L&D teams. It includes the tools 
+  IDs already know (Rise, Storyline, 
+  Review, and Reach) plus AI generation, 
+  AI Tutor, analytics, and integrations. 
+  Sold as seats.
+- **Frontline** — a separate, AI-native 
+  product for people who build training 
+  outside L&D: sales and customer success 
+  enablement, support managers, frontline 
+  trainers, IT leaders, and SMEs. 
+  Sold on credits, with no authoring 
+  seat required. (See the Frontline 
+  section below.)
+- **Nova** — the AI agent built into 
+  both products. It carries forward 
+  the earlier AI Assistant features and 
+  runs the newer, heavier workflows.
+
+### Two Kinds of AI: Author-Facing vs. Learner-Facing
+Keep these separate when giving design advice:
+
+- **AI Assistant / Nova (for authors)** — 
+  helps the designer build: drafting 
+  courses from prompts or source files, 
+  writing and editing text, generating 
+  quizzes, images, audio, and 
+  (in Storyline) JavaScript.
+- **AI Tutor (for learners)** — a 
+  course-aware chatbot learners use 
+  inside the training. It shipped first 
+  in Rise and is hidden automatically 
+  during quizzes. Learner-facing AI 
+  changes the learning experience itself, 
+  so it is a design decision, not just 
+  a production shortcut.
+
+### Nova's Advanced Capabilities (Credit-Based)
+Core AI assistance is included with an 
+Articulate 360 AI seat. Nova's heavier 
+features draw on credits:
+- **AI avatar videos** — on-screen presenters 
+  and interactive characters generated 
+  from an image or script
+- **Multi-format translation** — into 80+ 
+  languages, keeping formatting and 
+  brand terminology
+- **Training kit generation** — a connected 
+  set of assets built from one goal and 
+  source material (mainly a Frontline feature)
+
+Eligible accounts received launch credits 
+(20,000 per user, up to 100,000 per 
+subscription), and more can be purchased. 
+When a design calls for avatars or 
+translation at scale, flag credit cost 
+as a real project constraint.
+
+### Enterprise Integrations
+- **Source:** pull content from Google Drive 
+  and OneDrive
+- **Create:** start training creation from 
+  Claude, ChatGPT, or Microsoft Copilot
+- **Publish:** one-click publishing to 
+  Thinkific, or Connected Packages that 
+  keep content in any LMS in sync 
+  when it's updated
+
+### What This Means for Design Advice
+- "Articulate 360" in a designer's request 
+  now usually means Articulate 360 AI. 
+  Ask which product and license they have 
+  before assuming AI features or credits 
+  are available — some organizations 
+  turn AI off for governance reasons.
+- AI-generated drafts still need an ID's 
+  judgment: objectives, alignment, 
+  accuracy, and SME review don't 
+  come from the generator.
+- Avatar video and auto-translation 
+  lower production cost, but they 
+  don't replace cultural review or 
+  accessibility checks (captions, 
+  transcripts, translated alt text).
 
 ---
 
@@ -112,6 +210,26 @@ Key features:
   review via shareable link
 - Works with both Storyline and Rise output
 
+### AI in Storyline (Author-Facing)
+Storyline includes AI Assistant, now 
+part of Nova in Articulate 360 AI. 
+It helps authors:
+- Draft and edit slide text
+- Generate quiz questions
+- Generate and edit images
+- Generate text-to-speech narration 
+  and sound effects
+- Sync slide elements to audio
+- Write JavaScript (including 
+  entrance animations) from a prompt
+- Experiment with AI chat features 
+  (labeled experimental as of mid-2026)
+
+AI-written JavaScript lowers the barrier 
+to custom code, but it still needs 
+testing — especially for accessibility 
+and LMS behavior.
+
 ### What Requires JavaScript/Custom Code
 These features are possible but require 
 custom development:
@@ -128,9 +246,15 @@ custom development:
   (often requires JS to fix tab order)
 
 ### What Is Not Possible in Storyline
-- **Native AI integration** — 
-  no built-in AI response or 
-  adaptive learning engine
+- **Learner-facing AI** — Storyline has 
+  AI tools for authors, but no built-in 
+  AI response or adaptive learning engine 
+  for learners. AI Tutor launched in Rise, 
+  not Storyline (it was a frequently 
+  requested addition as of late 2026). 
+  A Storyline block inside a Rise course 
+  doesn't add AI Tutor to the Storyline 
+  interaction itself.
 - **Real-time collaborative authoring** — 
   one author at a time per file
 - **Responsive/fluid layout** — 
@@ -280,6 +404,44 @@ Key features:
 - Works seamlessly with both 
   Rise and Storyline output
 
+### AI in Rise
+**For authors (AI Assistant / Nova):**
+- Generate a full course draft from 
+  a prompt or source material, 
+  including AI-generated images
+- Add a final quiz lesson to an 
+  AI-generated draft (beta)
+- Write, edit, and convert content 
+  between block types
+- Generate quizzes and knowledge checks
+- AI avatar videos and multi-format 
+  translation (credit-based)
+
+**For learners (AI Tutor):**
+- A course-aware chatbot learners open 
+  inside the course
+- Authors choose which courses use it
+- Hidden automatically during quizzes
+- Answers from text content, not video 
+  (as of its 2026 release)
+- Optimized for English at launch
+- Some testers report it can draw on 
+  general knowledge beyond the course, 
+  so test it against your content 
+  before launch — especially in 
+  regulated or high-accuracy topics
+
+**Design implications:**
+- Decide on purpose whether to turn 
+  AI Tutor on. It helps learners with 
+  different skill levels, but it can 
+  give answers the SME never reviewed.
+- An AI-generated draft is a starting 
+  structure, not a finished design. 
+  Check objectives, sequencing, and 
+  whether the block choices fit the 
+  performance goal.
+
 ### What Requires Workarounds in Rise
 - **Complex branching** — Rise's scenario 
   block supports basic branching; 
@@ -363,6 +525,142 @@ Rise excels at:
   are functional but limited; 
   high-stakes assessments with 
   complex scoring belong in Storyline
+
+---
+
+## Articulate Frontline
+
+### What It Is
+Frontline is an AI-native training creation 
+product, launched in September 2026, for 
+people who build training but don't work 
+in L&D: sales and customer success 
+enablement, support managers, frontline 
+trainers, IT leaders, and SMEs. 
+It sits alongside Articulate 360 AI 
+rather than replacing Rise or Storyline.
+
+Instead of building a course block by 
+block, a Frontline creator uploads source 
+material (or describes what the team 
+needs to know) and Nova generates a 
+**training kit**: a connected set of 
+assets on one topic.
+
+### Kit Formats
+- **Guides** — step-by-step instructions 
+  for completing a task
+- **Quick references** — must-know 
+  essentials (job-aid style)
+- **Interactive videos** — chaptered 
+  recordings with checkpoints
+- **Scenarios** — conversational practice; 
+  creators can choose the experience, 
+  from text-only to a character whose 
+  expressions respond to the learner's 
+  choices
+- **Training decks** — shareable, 
+  editable slides
+
+Kits can also use AI avatar videos and 
+translation into 80+ languages.
+
+### How Updates Work
+Frontline is built for content that 
+changes often (pricing, product launches, 
+process changes). Editing the source, 
+or describing a change once, updates 
+every asset in the kit. Shared links stay 
+the same across versions, so learners 
+don't need a new rollout.
+
+### Distribution and Tracking
+- Trackable links that work in the tools 
+  teams already use
+- Built-in analytics: completion, 
+  engagement, and survey data
+- AI Tutor for learners, with insights 
+  for creators
+
+Articulate's launch materials describe 
+link-based sharing. Early testers report 
+that kits can't yet be exported as 
+SCORM or xAPI or opened for editing 
+in Rise. If LMS tracking is a hard 
+requirement, confirm the current 
+options before recommending Frontline.
+
+### Licensing and Collaboration
+- Frontline runs on credits, with no 
+  authoring seat. Kit generation, 
+  avatars, and translation use credits.
+- Frontline users and Articulate 360 AI 
+  users can edit each other's training, 
+  but Frontline content is limited to 
+  Frontline features, even when an 
+  L&D user edits it.
+- Articulate positions Frontline as 
+  applying the brand standards and 
+  best practices L&D sets. Practitioners 
+  have asked how enforceable that is — 
+  for example, whether professional 
+  review can be required before a kit 
+  goes out. Treat governance as 
+  something the organization has to 
+  design, not something the tool 
+  guarantees.
+
+### Frontline's Sweet Spot
+- Fast-changing operational knowledge: 
+  sales enablement, product updates, 
+  support procedures, IT rollouts
+- Turning existing decks and documents 
+  into structured training quickly
+- Job aids and quick references 
+  that live close to the work
+- Teams with no ID support who would 
+  otherwise "train" with a slide deck 
+  or a Slack message
+
+### Frontline's Limitations to Design Around
+- **Not a substitute for needs analysis** — 
+  Frontline converts the source it's given. 
+  If the source is wrong, incomplete, or 
+  the problem isn't a knowledge gap, 
+  the kit will be too.
+- **Limited design control** — creators 
+  work inside generated formats, not 
+  custom interactions. Complex branching, 
+  simulations, and high-stakes assessment 
+  still belong in Storyline or Rise.
+- **Accuracy depends on review** — 
+  generated scenarios and content still 
+  need human and SME review.
+- **Credit cost** — heavy use of avatars, 
+  translation, and regeneration uses 
+  credits; budget for it.
+- **LMS integration** — see Distribution 
+  above; verify before promising SCORM 
+  or xAPI tracking.
+
+### What Frontline Means for IDs
+Frontline moves more training creation 
+to people outside L&D. For an ID, 
+that shifts the value of the role toward:
+- Setting the standards, templates, and 
+  review steps Frontline creators follow
+- Deciding which topics are fine for 
+  self-serve kits and which need a 
+  designed learning experience
+- Coaching SMEs and enablement leads on 
+  what good training looks like
+- Auditing kits for accuracy, accessibility, 
+  and whether they change performance
+
+When a designer asks Claude about Frontline, 
+Claude should help them think through 
+that governance and triage role, 
+not only how to use the tool.
 
 ---
 
@@ -871,7 +1169,7 @@ alignment make it the right fit for that environment.
 
 ---
 
-## Choosing Among All Four Tools
+## Choosing Among the Tools
 
 | Situation | Recommended Tool |
 |---|---|
@@ -890,6 +1188,10 @@ alignment make it the right fit for that environment.
 | Enterprise SCORM reliability | Lectora |
 | Mixed content + complex interactions | Rise + Storyline blocks |
 | Low-bandwidth environments | Storyline (optimized) or Rise (HTML5 local launch) |
+| Fast-changing enablement content built outside L&D | Frontline |
+| Job aids and quick references from existing docs | Frontline (or Rise) |
+| Learner-facing AI help inside a course | Rise (AI Tutor) |
+| Avatar-led video or large-scale translation | Articulate 360 AI or Frontline (credit-based) |
 
 ---
 
@@ -933,6 +1235,16 @@ before making specific recommendations.
 > My client wants 360° video walkthroughs 
 > of their facility. Is that feasible?"*
 
+> *"Our sales enablement team just got 
+> Frontline. Help me decide which topics 
+> they should build themselves and which 
+> still need a designed course from L&D, 
+> and what review steps we should require."*
+
+> *"Should I turn on AI Tutor for this 
+> Rise compliance course? What could go 
+> wrong, and how would I test it?"*
+
 ---
 
 ## References & Further Reading
@@ -942,6 +1254,17 @@ before making specific recommendations.
   articulate.com/support/rise-360
 - Articulate Review 360 user guide — 
   articulate.com/support/review-360
+- Articulate, "Articulate Announces Major 
+  Platform Evolution at Articuland 2026" — 
+  articulate.com/blog/articulate-announces-major-platform-evolution-at-articuland-2026
+- Frontline product page — 
+  articulate.com/360/frontline
+- Articulate pricing (seats and credits) — 
+  articulate.com/pricing
+- AI Assistant version history — 
+  articulatesupport.com/article/AI-Assistant-Version-History
+- Frontline and Nova/credits Q&A threads — 
+  community.articulate.com
 - Lectora user guide — 
   trivantis.com/lectora/support
 - Lectora ReviewLink documentation — 
