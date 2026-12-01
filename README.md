@@ -259,5 +259,11 @@ build learning experiences that actually work.
 
 ---
 
+## License
+
+This collection is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You're free to share and adapt these skills, including for commercial work, as long as you credit Trina Rimmer and link to the license. See [LICENSE](LICENSE) for the full terms.
+
+---
+
 *Built for instructional designers 
 who want AI that understands their craft.*
