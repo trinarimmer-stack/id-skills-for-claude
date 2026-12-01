@@ -261,3 +261,16 @@ build learning experiences that actually work.
 
 *Built for instructional designers 
 who want AI that understands their craft.*
+
+---
+
+## License
+
+© 2026 Trina Rimmer. The skill files in this repository are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+You are free to use, adapt, and build on them — including in paid client work —
+as long as you credit the source. Suggested attribution:
+
+> Adapted from *ID Skills for Claude* by Trina Rimmer
+> (https://github.com/trinarimmer-stack/id-skills-for-claude)
